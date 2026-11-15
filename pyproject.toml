@@ -3,7 +3,7 @@ name = "website"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 dependencies = [
     "ibis-framework[duckdb]>=10.8.0",
     "jupyter>=1.1.1",
